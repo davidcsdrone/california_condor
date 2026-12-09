@@ -110,3 +110,19 @@ section.row{margin-top:var(--space)}
 @media (prefers-reduced-motion:reduce){
   .motion .reveal{opacity:1;transform:none;transition:none}
 }
+
+a[href="california-condor-essay.pdf"] {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0.65rem 1.3rem;
+    border-radius: 4px;
+    background: #171613;
+    color: #f5f0e6;
+    font-weight: 600;
+    text-decoration: none;
+}
+a[href="california-condor-essay.pdf"]:hover {
+    background: #3e372f;
+    text-decoration: underline;
+}
